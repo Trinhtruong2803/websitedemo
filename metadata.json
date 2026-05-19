@@ -1,0 +1,6 @@
+{
+  "name": "LuxeHome Furniture",
+  "description": "Website bán nội thất cao cấp, hiện đại với trải nghiệm cinematic và quản trị thông minh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
